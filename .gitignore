@@ -1,0 +1,16 @@
+# Large data files (not in repo)
+*.npy
+*.npz
+*.cov
+*.fits
+*.hdf5
+*.pkl
+
+# Output
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
